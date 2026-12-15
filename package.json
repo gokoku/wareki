@@ -43,7 +43,7 @@
   },
   "overrides": {
     "lodash": ">=4.18.1",
-    "serialize-javascript": ">=7.0.5",
+    "serialize-javascript": ">=7.1.3",
     "yaml": ">=2.0.0",
     "svgo": ">=4.1.0",
     "glob": "~10.5.0",
@@ -51,11 +51,15 @@
     "nth-check": ">=2.0.1",
     "postcss": ">=8.5.23",
     "uuid": ">=14.0.0",
-    "eslint": ">=9.26.0",
+    "eslint": ">=8.57.1 <9",
     "fast-uri": ">=4.2.3",
-    "brace-expansion": ">=5.0.7",
+    "brace-expansion@1": ">=1.1.22 <2",
+    "brace-expansion@2": ">=2.1.8 <3",
+    "brace-expansion@3": ">=3.0.10 <4",
+    "brace-expansion@4": ">=4.0.1 <5",
+    "brace-expansion@5": ">=5.1.4 <6",
     "bfj": ">=9.1.3",
-    "@babel/core": ">=7.29.6",
+    "@babel/core": ">=7.29.6 <8",
     "@tootallnate/once": ">=2.0.1",
     "js-yaml": ">=5.2.2",
     "http-proxy-middleware": ">=4.2.2",
@@ -64,7 +68,13 @@
     "ajv-formats": {
       "ajv": ">=8.18.0"
     },
-    "schema-utils": {
+    "schema-utils@2": {
+      "ajv": "6.14.0"
+    },
+    "schema-utils@3": {
+      "ajv": "6.14.0"
+    },
+    "schema-utils@4": {
       "ajv": ">=8.18.0"
     },
     "workbox-build": {
